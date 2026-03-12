@@ -1,0 +1,81 @@
+li{
+    margin: 1rem 1rem 1rem 0;
+    width: 20rem;
+    display: flex;
+    /* justify-content: space-between; */
+    /* border: 1px solid black; */
+    padding: 0.2rem;
+}
+
+.book{
+    font-size: 1.5rem;
+}
+
+.todo-container{
+    height: 35rem;
+    width: 30rem;
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 1rem;
+    margin-top: 3rem;
+    padding: 1.5rem;
+}
+
+.inp{
+    margin: 1rem 0;
+}
+
+.inp input{
+    all: unset;
+    border: 0.1px solid black;
+    width: 15rem;
+    padding: 0.4rem;
+    border-radius: 1rem;
+    margin-right: 0.4rem;
+}
+
+.inp button{
+    all: unset;
+    cursor: pointer;
+    padding: 0.4rem 1.7rem;
+
+    border-radius: 1rem;
+    background-color: #f85a29;
+    color: white;
+}
+
+li i{
+    font-size: 1rem;
+    opacity: 0.5;
+}
+
+.tick{
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    border: 0.1px solid;
+    margin-right: 0.7rem;
+}
+
+.ticked{
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    background-color: orangered;
+    color: white;
+    margin-right: 0.7rem;
+}
+
+.cutmark{
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.tick i{
+    font-size: 1.1rem;
+}
+
+.delete{
+    margin : 0.25rem 0 0 auto;
+    
+}
